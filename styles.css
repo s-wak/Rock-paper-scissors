@@ -1,0 +1,35 @@
+.rock, .paper , .scissors{
+    width: 40px;
+    height: 40px;
+}
+
+.master-div{
+    display: grid;
+    grid-template-rows: 1fr auto;
+    align-items: start;
+    justify-items: center;
+    gap: 20px;
+    height: 300px;
+    margin-top: 50px;
+}
+.image-div{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    justify-content: center;
+    height: 60px;
+}
+.display-div{
+    margin-top: 20px;
+    padding: 15px 20px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: lightgrey;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    white-space: pre-line;
+    width: 300px;
+    box-shadow: 0 2 4px rgbq(0, 0, 0, 0.2);
+    text-align: left;
+}
